@@ -15,6 +15,6 @@
 <rect width="800" height="500" fill="url(#glow)"/>
 <circle cx="400" cy="250" r="34" fill="none" stroke="#ffb347" stroke-width="16"/><circle cx="268" cy="168" r="20" fill="#ff7a1a"/><circle cx="540" cy="160" r="20" fill="#ffb347"/><circle cx="560" cy="330" r="20" fill="#ff7a1a"/><circle cx="245" cy="335" r="20" fill="#ffb347"/><path d="M285 182 L368 226 M435 224 L522 178 M438 272 L540 314 M362 274 L262 318" stroke="#e8eefc" stroke-width="10" opacity="0.55" stroke-linecap="round"/>
 <text x="48" y="428" font-family="'Segoe UI', Arial, sans-serif" font-size="30" font-weight="700" fill="#eef3ff">Smart Image Enhancement</text>
-<text x="48" y="462" font-family="Consolas, monospace" font-size="17" letter-spacing="4" fill="#ff7a1a">AI & DATA</text>
+<text x="48" y="462" font-family="Consolas, monospace" font-size="17" letter-spacing="4" fill="#ff7a1a">AI &amp; DATA</text>
 <rect x="0" y="492" width="800" height="8" fill="#ffb347"/>
 </svg>
