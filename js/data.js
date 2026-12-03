@@ -24,13 +24,13 @@ window.PROJECTS_DATA = [
     categoryLabel: 'Mobile & Cloud',
     badge: 'Flutter · Firebase',
     image: 'assets/img/smart-campus-map.png',
-    summary: 'Cross-platform Flutter campus companion featuring interactive KML university building navigation, floor selection, event management, and Firebase authentication/storage.',
+    summary: 'Cross-platform Flutter campus companion featuring corridor-constrained A* routing across interactive multi-floor vector building/room maps, Cloud Firestore event management, and bilingual Arabic/English support.',
     highlights: [
-      'Interactive campus map parsing custom KML building/room coordinates with search and details panels.',
-      'Role-aware event discovery and admin management screens backed by Cloud Firestore.',
-      'Includes Firebase Auth flows, profile management, and light/dark UI themes.'
+      'Interactive FlutterMap vector canvas rendering JSON building & room polygons with floor switching (0–8) and A* pathfinding.',
+      'Role-aware event discovery and admin management screens backed by Cloud Firestore, FCM push alerts & Firebase Storage.',
+      'Includes Firebase Auth + Google Sign-In, App Check, encrypted session storage, and Neo Campus dark/light UI themes.'
     ],
-    tags: ['Flutter', 'Dart', 'Firebase Auth', 'Cloud Firestore', 'KML Maps'],
+    tags: ['Flutter', 'Dart', 'Corridor A*', 'Cloud Firestore', 'Firebase Auth'],
     url: 'https://github.com/Mo-3mad/smart-campus'
   },
   {
