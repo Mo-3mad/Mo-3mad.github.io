@@ -60,6 +60,20 @@
     });
   }
 
+  /* In-page anchors: scroll only, never change the URL (no #hash). */
+  $$('a[href^="#"]').forEach(function (link) {
+    link.addEventListener('click', function (e) {
+      var hash = link.getAttribute('href');
+      e.preventDefault();
+      if (hash === '#' || hash === '#top') {
+        window.scrollTo({ top: 0, behavior: prefersReduced ? 'auto' : 'smooth' });
+        return;
+      }
+      var target = document.querySelector(hash);
+      if (target) target.scrollIntoView({ behavior: prefersReduced ? 'auto' : 'smooth', block: 'start' });
+    });
+  });
+
   /* ---------- Scrollspy ---------- */
   var spyLinks = $$('.nav-link');
   var sections = spyLinks
