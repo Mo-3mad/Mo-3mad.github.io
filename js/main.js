@@ -92,7 +92,7 @@
         // Toggle both ways: animations replay every time a section re-enters view.
         entry.target.classList.toggle('revealed', entry.isIntersecting);
       });
-    }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
+    }, { threshold: 0.04, rootMargin: '0px 0px 22% 0px' });
     revealEls.forEach(function (el) { revealer.observe(el); });
   } else {
     revealEls.forEach(function (el) { el.classList.add('revealed'); });

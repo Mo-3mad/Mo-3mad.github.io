@@ -208,8 +208,8 @@ button { font-family: inherit; }
 /* ---------- Reveal on scroll ---------- */
 .reveal {
   opacity: 0;
-  transform: translateY(34px);
-  transition: opacity 0.85s var(--ease-out), transform 0.85s var(--ease-out);
+  transform: translateY(16px);
+  transition: opacity 0.55s var(--ease-out), transform 0.55s var(--ease-out);
   transition-delay: var(--d, 0s);
 }
 .reveal.revealed { opacity: 1; transform: none; }
@@ -755,7 +755,7 @@ button { font-family: inherit; }
   .nav-links { order: 4; }
   .brand-text { display: none; }
   .hero { padding-top: calc(var(--header-h) + 2.6rem); }
-  .scroll-hint { display: none; }
+  .scroll-hint { display: flex; }
   .section { padding: 3.8rem 0; }
   .skills-grid { grid-template-columns: 1fr; }
   .contact-box { padding: 1.7rem 1.3rem; }
