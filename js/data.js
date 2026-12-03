@@ -94,8 +94,8 @@ window.PROJECTS_DATA = [
     image: 'assets/img/edsim51-sim.png',
     summary: 'Dual implementation of an 8051 serial smart home controller written in both Embedded C and native 8051 Assembly using Timer0 and UART serial interrupts.',
     highlights: [
-      '8051 Assembly (`ASS.txt`) configuring Timer1 Mode 2 baud generator (9600 baud) and Timer0/Serial ISRs.',
-      'Equivalent Embedded C implementation (`main.c`) with active-low relay control.',
+      '8051 Assembly (ASS.txt) configuring Timer1 Mode 2 baud generator (9600 baud) and Timer0/Serial ISRs.',
+      'Equivalent Embedded C implementation (main.c) with active-low relay control.',
       'Verified with Proteus schematic simulation and EdSim51DI register/UART traces.'
     ],
     tags: ['8051 Assembly', 'Embedded C', 'UART ISR', 'Timer0/1', 'Proteus'],
@@ -111,9 +111,9 @@ window.PROJECTS_DATA = [
     image: null,
     summary: 'Compiler front-end parser and semantic AST visualizer built with ANTLR4 and Java supporting if/if-else conditionals, for loops, operator precedence, and custom syntax error pointers.',
     highlights: [
-      'Custom ANTLR4 context-free grammar (`Test.g4`) with labeled alternatives for AST construction.',
-      'Generates both graphical Swing parse tree visualization and semantic AST output (`ASTVisitor.java`).',
-      'Custom `MyErrorListener` pinpointing syntax errors.'
+      'Custom ANTLR4 context-free grammar (Test.g4) with labeled alternatives for AST construction.',
+      'Generates both graphical Swing parse tree visualization and semantic AST output (ASTVisitor.java).',
+      'Custom MyErrorListener pinpointing syntax errors.'
     ],
     tags: ['Java', 'ANTLR4', 'Compilers', 'AST', 'Swing'],
     url: 'https://github.com/Mo-3mad/Control-Flow-Syntax-Analyzer'
@@ -176,8 +176,8 @@ window.PROJECTS_DATA = [
     image: 'assets/img/audio-amp-pcb.jpg',
     summary: 'Low-voltage LM386 audio power amplifier designed, simulated with WAV audio signals, routed as a single-layer PCB in Proteus, and fabricated on copper-clad board.',
     highlights: [
-      'Complete Proteus schematic simulation (`System/`) with audio test signals and gain/decoupling network.',
-      'Clean DRC/CRC-verified single-layer copper PCB layout (`PCB.pdf`) ready for etching.'
+      'Complete Proteus schematic simulation (System/) with audio test signals and gain/decoupling network.',
+      'Clean DRC/CRC-verified single-layer copper PCB layout (PCB.pdf) ready for etching.'
     ],
     tags: ['Proteus', 'PCB Layout', 'LM386', 'Analog Electronics'],
     url: 'https://github.com/Mo-3mad/LM386-Audio-Amplifier-PCB'
@@ -190,9 +190,9 @@ window.PROJECTS_DATA = [
     categoryLabel: 'Embedded & Robotics',
     badge: 'ESP32 · Bluetooth',
     image: null,
-    summary: 'ESP32 wireless RC car firmware utilizing `BluetoothSerial` classic Bluetooth SPP and an L298N dual H-bridge motor driver with PWM speed control.',
+    summary: 'ESP32 wireless RC car firmware utilizing BluetoothSerial classic Bluetooth SPP and an L298N dual H-bridge motor driver with PWM speed control.',
     highlights: [
-      'Supports directional drive commands (`F`, `B`, `L`, `R`, `S`) and 11 PWM speed steps (`0`–`9`, `q`).',
+      'Supports directional drive commands (F, B, L, R, S) and 11 PWM speed steps (0–9, q).',
       'Uses ESP32 LEDC hardware PWM channels for smooth motor speed modulation.'
     ],
     tags: ['ESP32', 'BluetoothSerial', 'Arduino C++', 'L298N', 'PWM'],
@@ -206,9 +206,9 @@ window.PROJECTS_DATA = [
     categoryLabel: 'Power Electronics & PCB',
     badge: 'Proteus PCB',
     image: null,
-    summary: 'Regulated DC power supply schematic, autorouted PCB layout, and exportable copper trace artwork (`Board.pdf`) built in Proteus.',
+    summary: 'Regulated DC power supply schematic, autorouted PCB layout, and exportable copper trace artwork (Board.pdf) built in Proteus.',
     highlights: [
-      'Includes schematic/PCB project files (`New Project.pdsprj`), routing backups, and printable etching mask (`Board.pdf`).'
+      'Includes schematic/PCB project files (New Project.pdsprj), routing backups, and printable etching mask (Board.pdf).'
     ],
     tags: ['Proteus', 'PCB Design', 'Power Electronics'],
     url: 'https://github.com/Mo-3mad/DC-Power-Supply-PCB'
@@ -223,7 +223,7 @@ window.PROJECTS_DATA = [
     image: null,
     summary: 'Inductive metal detector circuit schematic and multi-panel printable PCB artwork designed in Proteus.',
     highlights: [
-      'Includes Proteus circuit & PCB project (`metal detector.pdsprj`) and multi-copy transfer layout (`metal detector.pdf`).'
+      'Includes Proteus circuit & PCB project (metal detector.pdsprj) and multi-copy transfer layout (metal detector.pdf).'
     ],
     tags: ['Proteus', 'PCB Layout', 'Analog Sensors'],
     url: 'https://github.com/Mo-3mad/Metal-Detector-Circuit'
@@ -253,7 +253,7 @@ window.PROJECTS_DATA = [
     image: null,
     summary: 'MIPS Assembly implementation of iterative binary search for the MARS simulator with register-preserving stack frames and syscall I/O.',
     highlights: [
-      'Cleanly saves/restores `$ra`, `$a0–$a3`, `$s0–$s1` across `$sp` stack frames.',
+      'Cleanly saves/restores $ra, $a0–$a3, $s0–$s1 across $sp stack frames.',
       'Handles found index output and not-found edge cases via MARS syscalls.'
     ],
     tags: ['MIPS Assembly', 'MARS', 'Algorithms', 'Computer Organization'],
@@ -269,8 +269,8 @@ window.PROJECTS_DATA = [
     image: null,
     summary: 'Four low-level MIPS Assembly programs covering floating-point arithmetic, iterative/subroutine math, array sorting, and stack-safe string copying.',
     highlights: [
-      'Fahrenheit-to-Celsius converter using IEEE-754 double-precision coprocessor 1 (`ldc1`, `add.d`, `mul.d`, `div.d`).',
-      'Factorial calculator, array sorting, and byte-level `strcpy` subroutine (`lbu`/`sb`).'
+      'Fahrenheit-to-Celsius converter using IEEE-754 double-precision coprocessor 1 (ldc1, add.d, mul.d, div.d).',
+      'Factorial calculator, array sorting, and byte-level strcpy subroutine (lbu/sb).'
     ],
     tags: ['MIPS Assembly', 'FPU', 'MARS Simulator', 'Low-Level Programming'],
     url: 'https://github.com/Mo-3mad/MIPS-Assembly-Programs'

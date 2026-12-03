@@ -88,7 +88,7 @@
           .join('');
 
         return `
-          <article class="project-card" data-id="${p.id}" tabindex="0" role="button" aria-label="View details for ${p.name}">
+          <article class="project-card" data-id="${p.id}">
             ${thumb}
             <div class="project-content">
               <div class="project-meta">
@@ -99,8 +99,8 @@
               <p class="project-desc">${p.summary}</p>
               <div class="tech-pills">${tags}</div>
               <div class="project-footer">
-                <span class="details-hint">Details &rarr;</span>
-                <a href="${p.url}" target="_blank" rel="noopener" class="repo-link" onclick="event.stopPropagation()">
+                <button type="button" class="details-btn" aria-label="Details for ${p.name}">Details &rarr;</button>
+                <a href="${p.url}" target="_blank" rel="noopener" class="repo-link">
                   GitHub &nearr;
                 </a>
               </div>
@@ -111,14 +111,15 @@
       .join('');
 
     projectsGrid.querySelectorAll('.project-card').forEach((card) => {
-      const open = () => openProjectModal(card.dataset.id);
-      card.addEventListener('click', open);
-      card.addEventListener('keydown', (e) => {
-        if (e.key === 'Enter' || e.key === ' ') {
-          e.preventDefault();
-          open();
-        }
+      const id = card.dataset.id;
+      card.addEventListener('click', (e) => {
+        if (e.target.closest('a, button')) return;
+        openProjectModal(id);
       });
+      const detailsBtn = card.querySelector('.details-btn');
+      if (detailsBtn) {
+        detailsBtn.addEventListener('click', () => openProjectModal(id));
+      }
     });
   }
 
