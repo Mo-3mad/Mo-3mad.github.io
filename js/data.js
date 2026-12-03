@@ -40,7 +40,7 @@ window.PROJECTS_DATA = [
     category: 'ai',
     categoryLabel: 'AI & Search Algorithms',
     badge: 'Python · Streamlit',
-    image: null,
+    image: 'assets/img/covers/optimized-flight-trip.svg',
     summary: 'Flight route optimization engine comparing 7 search algorithms (BFS, DFS, DLS, IDS, UCS, Greedy Best-First, and A*) across a real global airport graph dataset with an interactive Streamlit & Plotly interface.',
     highlights: [
       'Models global airports and haversine/distance heuristics as an undirected weighted graph problem.',
@@ -57,7 +57,7 @@ window.PROJECTS_DATA = [
     category: 'ai',
     categoryLabel: 'AI & Logic Programming',
     badge: 'Prolog',
-    image: null,
+    image: 'assets/img/covers/customer-service-expert-system.svg',
     summary: 'Rule-based Prolog expert system designed to classify customer support inquiries (account management, transactions, technical troubleshooting) and guide interactive issue resolution.',
     highlights: [
       'Structured facts and inference rules for multi-category digital finance customer support.',
@@ -74,7 +74,7 @@ window.PROJECTS_DATA = [
     category: 'embedded',
     categoryLabel: 'Embedded Systems',
     badge: 'AT89S52 · Keil C',
-    image: 'assets/img/smart-home-8051.jpg',
+    image: 'assets/img/covers/smart-home-8051-lcd-keypad.svg',
     summary: 'AT89S52 (8051) embedded smart home automation system supporting local 4x4 matrix keypad control, I2C 16x2 LCD status display, UART Bluetooth/serial commands, and 4-channel relay actuation.',
     highlights: [
       'Bit-banged I2C driver for PCF8574 LCD display and debounced 4x4 keypad scanner.',
@@ -91,7 +91,7 @@ window.PROJECTS_DATA = [
     category: 'embedded',
     categoryLabel: 'Embedded & Assembly',
     badge: '8051 C + ASM',
-    image: 'assets/img/edsim51-sim.png',
+    image: 'assets/img/covers/smart-home-8051-serial.svg',
     summary: 'Dual implementation of an 8051 serial smart home controller written in both Embedded C and native 8051 Assembly using Timer0 and UART serial interrupts.',
     highlights: [
       '8051 Assembly (ASS.txt) configuring Timer1 Mode 2 baud generator (9600 baud) and Timer0/Serial ISRs.',
@@ -108,7 +108,7 @@ window.PROJECTS_DATA = [
     category: 'software',
     categoryLabel: 'Compilers',
     badge: 'Java · ANTLR4',
-    image: null,
+    image: 'assets/img/covers/control-flow-syntax-analyzer.svg',
     summary: 'Compiler front-end parser and semantic AST visualizer built with ANTLR4 and Java supporting if/if-else conditionals, for loops, operator precedence, and custom syntax error pointers.',
     highlights: [
       'Custom ANTLR4 context-free grammar (Test.g4) with labeled alternatives for AST construction.',
@@ -125,7 +125,7 @@ window.PROJECTS_DATA = [
     category: 'software',
     categoryLabel: 'Operating Systems',
     badge: 'C · 8 Algorithms',
-    image: null,
+    image: 'assets/img/covers/cpu-scheduling-algorithms.svg',
     summary: 'Complete C implementations of 8 core OS CPU scheduling policies comparing turnaround, waiting, and response behavior across preemptive and non-preemptive workloads.',
     highlights: [
       'Includes FCFS, SJF, SRTF, Round Robin, Priority (Non-Preemptive), Priority (RR), Multilevel Queue, and Multilevel Feedback Queue.',
@@ -141,7 +141,7 @@ window.PROJECTS_DATA = [
     category: 'ai',
     categoryLabel: 'Computer Vision & DIP',
     badge: 'Python · Tkinter',
-    image: null,
+    image: 'assets/img/covers/smart-image-enhancement.svg',
     summary: 'Interactive desktop image processing suite in Python & Tkinter implementing spatial/frequency enhancement filters, histogram operations, thresholding, and noise reduction.',
     highlights: [
       'Real-time GUI controls for contrast stretching, log/power-law transforms, smoothing, and sharpening.',
@@ -157,7 +157,7 @@ window.PROJECTS_DATA = [
     category: 'ai',
     categoryLabel: 'Data & Probability',
     badge: 'Python · SciPy',
-    image: null,
+    image: 'assets/img/covers/random-variables-analysis.svg',
     summary: 'Statistical modeling and visualization of discrete (Bernoulli, Binomial, Geometric, Uniform, Poisson) and continuous (Uniform, Exponential, Gaussian) random variables applied to real-world datasets.',
     highlights: [
       'Computes and plots PMFs, PDFs, CDFs, expectation, and variance using SciPy & Matplotlib.',
@@ -173,7 +173,7 @@ window.PROJECTS_DATA = [
     category: 'embedded',
     categoryLabel: 'Analog & PCB Design',
     badge: 'Proteus PCB',
-    image: 'assets/img/audio-amp-pcb.jpg',
+    image: 'assets/img/covers/lm386-audio-amplifier.svg',
     summary: 'Low-voltage LM386 audio power amplifier designed, simulated with WAV audio signals, routed as a single-layer PCB in Proteus, and fabricated on copper-clad board.',
     highlights: [
       'Complete Proteus schematic simulation (System/) with audio test signals and gain/decoupling network.',
@@ -189,7 +189,7 @@ window.PROJECTS_DATA = [
     category: 'embedded',
     categoryLabel: 'Embedded & Robotics',
     badge: 'ESP32 · Bluetooth',
-    image: null,
+    image: 'assets/img/covers/bluetooth-car.svg',
     summary: 'ESP32 wireless RC car firmware utilizing BluetoothSerial classic Bluetooth SPP and an L298N dual H-bridge motor driver with PWM speed control.',
     highlights: [
       'Supports directional drive commands (F, B, L, R, S) and 11 PWM speed steps (0–9, q).',
@@ -205,7 +205,7 @@ window.PROJECTS_DATA = [
     category: 'embedded',
     categoryLabel: 'Power Electronics & PCB',
     badge: 'Proteus PCB',
-    image: null,
+    image: 'assets/img/covers/dc-power-supply-pcb.svg',
     summary: 'Regulated DC power supply schematic, autorouted PCB layout, and exportable copper trace artwork (Board.pdf) built in Proteus.',
     highlights: [
       'Includes schematic/PCB project files (New Project.pdsprj), routing backups, and printable etching mask (Board.pdf).'
@@ -220,7 +220,7 @@ window.PROJECTS_DATA = [
     category: 'embedded',
     categoryLabel: 'Analog & PCB Design',
     badge: 'Proteus PCB',
-    image: null,
+    image: 'assets/img/covers/metal-detector-circuit.svg',
     summary: 'Inductive metal detector circuit schematic and multi-panel printable PCB artwork designed in Proteus.',
     highlights: [
       'Includes Proteus circuit & PCB project (metal detector.pdsprj) and multi-copy transfer layout (metal detector.pdf).'
@@ -235,7 +235,7 @@ window.PROJECTS_DATA = [
     category: 'embedded',
     categoryLabel: 'Digital Logic',
     badge: 'Logisim',
-    image: null,
+    image: 'assets/img/covers/4-bit-shift-register.svg',
     summary: '4-bit sequential shift register with parallel load implemented in Logisim using four clocked D flip-flops and 2:1 multiplexers.',
     highlights: [
       'Supports synchronized serial shifting and parallel loading controlled via a shared mode select line.'
@@ -250,7 +250,7 @@ window.PROJECTS_DATA = [
     category: 'software',
     categoryLabel: 'Computer Architecture',
     badge: 'MIPS · MARS',
-    image: null,
+    image: 'assets/img/covers/binary-search-mips.svg',
     summary: 'MIPS Assembly implementation of iterative binary search for the MARS simulator with register-preserving stack frames and syscall I/O.',
     highlights: [
       'Cleanly saves/restores $ra, $a0–$a3, $s0–$s1 across $sp stack frames.',
@@ -266,7 +266,7 @@ window.PROJECTS_DATA = [
     category: 'software',
     categoryLabel: 'Computer Architecture',
     badge: 'MIPS · MARS',
-    image: null,
+    image: 'assets/img/covers/mips-assembly-programs.svg',
     summary: 'Four low-level MIPS Assembly programs covering floating-point arithmetic, iterative/subroutine math, array sorting, and stack-safe string copying.',
     highlights: [
       'Fahrenheit-to-Celsius converter using IEEE-754 double-precision coprocessor 1 (ldc1, add.d, mul.d, div.d).',

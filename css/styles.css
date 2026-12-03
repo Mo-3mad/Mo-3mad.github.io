@@ -774,3 +774,19 @@ button { font-family: inherit; }
   .reveal { opacity: 1; transform: none; }
   .project-card.card-in { animation: none; }
 }
+
+/* ---------- v2.1 layout fixes: centered hero + section heads ---------- */
+.hero-inner {
+  grid-template-columns: 1fr;
+  justify-items: center;
+  text-align: center;
+  gap: 2.6rem;
+}
+.hero-content { max-width: 52rem; }
+.hero-subtitle, .hero-bio { margin-inline: auto; }
+.hero-cta { justify-content: center; }
+.hero-socials { justify-content: center; }
+.hero-card { width: min(580px, 100%); text-align: left; }
+.stats-row { justify-content: center; }
+.section-head { margin-inline: auto; text-align: center; }
+.section-desc { margin-inline: auto; }

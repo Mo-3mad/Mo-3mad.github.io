@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#0a1730"/><stop offset="1" stop-color="#050b18"/>
+</linearGradient>
+<radialGradient id="glow" cx="0.5" cy="0.42" r="0.55">
+<stop offset="0" stop-color="#ffb347" stop-opacity="0.20"/><stop offset="1" stop-color="#ffb347" stop-opacity="0"/>
+</radialGradient>
+<pattern id="dots" width="34" height="34" patternUnits="userSpaceOnUse">
+<circle cx="2" cy="2" r="1.6" fill="#94b8ff" opacity="0.13"/>
+</pattern>
+</defs>
+<rect width="800" height="500" fill="url(#bg)"/>
+<rect width="800" height="500" fill="url(#dots)"/>
+<rect width="800" height="500" fill="url(#glow)"/>
+<circle cx="400" cy="250" r="34" fill="none" stroke="#ffb347" stroke-width="16"/><circle cx="268" cy="168" r="20" fill="#ff7a1a"/><circle cx="540" cy="160" r="20" fill="#ffb347"/><circle cx="560" cy="330" r="20" fill="#ff7a1a"/><circle cx="245" cy="335" r="20" fill="#ffb347"/><path d="M285 182 L368 226 M435 224 L522 178 M438 272 L540 314 M362 274 L262 318" stroke="#e8eefc" stroke-width="10" opacity="0.55" stroke-linecap="round"/>
+<text x="48" y="428" font-family="'Segoe UI', Arial, sans-serif" font-size="30" font-weight="700" fill="#eef3ff">Smart Image Enhancement</text>
+<text x="48" y="462" font-family="Consolas, monospace" font-size="17" letter-spacing="4" fill="#ff7a1a">AI & DATA</text>
+<rect x="0" y="492" width="800" height="8" fill="#ffb347"/>
+</svg>

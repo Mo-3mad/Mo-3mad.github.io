@@ -89,10 +89,8 @@
     });
     var revealer = new IntersectionObserver(function (entries) {
       entries.forEach(function (entry) {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('revealed');
-          revealer.unobserve(entry.target);
-        }
+        // Toggle both ways: animations replay every time a section re-enters view.
+        entry.target.classList.toggle('revealed', entry.isIntersecting);
       });
     }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
     revealEls.forEach(function (el) { revealer.observe(el); });
@@ -121,10 +119,11 @@
     var statsObs = new IntersectionObserver(function (entries) {
       entries.forEach(function (entry) {
         if (!entry.isIntersecting) return;
-        $$('.stat-num[data-count]', statsRow).forEach(animateCount);
-        var grade = $('.stat-grade', statsRow);
-        if (grade) grade.classList.add('pop');
-        statsObs.disconnect();
+        if (entry.isIntersecting) {
+          $$('.stat-num[data-count]', statsRow).forEach(animateCount);
+          var grade = $('.stat-grade', statsRow);
+          if (grade) { grade.classList.remove('pop'); void grade.offsetWidth; grade.classList.add('pop'); }
+        }
       });
     }, { threshold: 0.4 });
     statsObs.observe(statsRow);
@@ -135,7 +134,12 @@
   if (proficiency) {
     var barObs = new IntersectionObserver(function (entries) {
       entries.forEach(function (entry) {
-        if (!entry.isIntersecting) return;
+        if (!entry.isIntersecting) {
+          // Reset so the bars animate again on the next entry.
+          $$('.bar-fill', proficiency).forEach(function (fill) { fill.style.width = '0%'; });
+          $$('.bar-pct', proficiency).forEach(function (pct) { pct.textContent = '0%'; });
+          return;
+        }
         $$('.bar-fill', proficiency).forEach(function (fill, i) {
           var level = parseInt(fill.getAttribute('data-level'), 10) || 0;
           window.setTimeout(function () { fill.style.width = level + '%'; }, prefersReduced ? 0 : i * 110);
@@ -152,7 +156,6 @@
           }
           window.requestAnimationFrame(step);
         });
-        barObs.disconnect();
       });
     }, { threshold: 0.3 });
     barObs.observe(proficiency);
