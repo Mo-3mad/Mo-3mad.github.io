@@ -5,6 +5,11 @@
 (function () {
   'use strict';
 
+  /* The URL stays static: strip any #fragment the page was opened with. */
+  if (window.location.hash) {
+    history.replaceState(null, '', window.location.pathname + window.location.search);
+  }
+
   var prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var finePointer = window.matchMedia('(pointer: fine)').matches;
 
