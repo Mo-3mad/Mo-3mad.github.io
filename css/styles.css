@@ -792,3 +792,7 @@ button { font-family: inherit; }
 .stats-row { justify-content: center; }
 .section-head { margin-inline: auto; text-align: center; }
 .section-desc { margin-inline: auto; }
+
+/* Availability row inside the profile card */
+.spec-item.spec-wide { grid-column: 1 / -1; }
+.spec-item.spec-wide .spec-val { display: flex; align-items: center; gap: 0.55rem; }
