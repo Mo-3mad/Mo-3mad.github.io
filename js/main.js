@@ -541,6 +541,10 @@
 
   /* ---------- Flagship preview tabs ---------- */
   var previewImg = $('#flagshipPreviewImg');
+  if (previewImg) {
+    var initFrame = previewImg.closest('.flagship-frame');
+    if (initFrame) initFrame.style.setProperty('--frame-bg', 'url("' + previewImg.getAttribute('src') + '")');
+  }
   var caption = $('#flagshipCaption');
   $$('.tab-btn').forEach(function (tab) {
     tab.addEventListener('click', function () {
@@ -551,7 +555,10 @@
       });
       var swap = function () {
         var frame = previewImg.closest('.flagship-frame');
-        if (frame) frame.classList.toggle('is-portrait', tab.getAttribute('data-fit') === 'portrait');
+        if (frame) {
+          frame.classList.toggle('is-portrait', tab.getAttribute('data-fit') === 'portrait');
+          frame.style.setProperty('--frame-bg', 'url("' + tab.getAttribute('data-img') + '")');
+        }
         previewImg.src = tab.getAttribute('data-img');
         if (caption) caption.textContent = tab.getAttribute('data-caption');
         previewImg.classList.remove('fading');
