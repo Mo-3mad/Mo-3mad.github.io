@@ -388,7 +388,7 @@ button { font-family: inherit; }
 .section-desc { color: var(--muted); margin-top: 0.8rem; }
 
 /* ---------- Flagship ---------- */
-.flagship-grid { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 2.4rem; align-items: start; }
+.flagship-grid { display: grid; grid-template-columns: 1.3fr 0.7fr; gap: 2.4rem; align-items: start; }
 .flagship-visual { border-radius: var(--radius); padding: 1rem; box-shadow: var(--shadow); }
 .tab-bar { display: flex; gap: 0.45rem; flex-wrap: wrap; margin-bottom: 0.9rem; }
 .tab-btn {
