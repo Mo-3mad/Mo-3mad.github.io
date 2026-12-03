@@ -69,6 +69,7 @@
   $$('a[href^="#"]').forEach(function (link) {
     link.addEventListener('click', function (e) {
       var hash = link.getAttribute('href');
+      if (!hash || hash.charAt(0) !== '#') return; // link now points elsewhere (e.g. a repo URL set later): let it work
       e.preventDefault();
       if (hash === '#' || hash === '#top') {
         window.scrollTo({ top: 0, behavior: prefersReduced ? 'auto' : 'smooth' });
