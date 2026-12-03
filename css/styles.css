@@ -749,8 +749,10 @@ button { font-family: inherit; }
   .nav-link { padding: 0.65rem 0.8rem; }
   .nav-link::after { display: none; }
   .nav-link.active { background: var(--accent-soft); }
-  .nav-toggle { display: flex; }
-  .nav-actions { margin-left: 0; }
+  .brand { order: 1; }
+  .nav-actions { order: 2; margin-left: 0.55rem; margin-right: auto; }
+  .nav-toggle { display: flex; order: 3; }
+  .nav-links { order: 4; }
   .brand-text { display: none; }
   .hero { padding-top: calc(var(--header-h) + 2.6rem); }
   .scroll-hint { display: none; }
