@@ -801,7 +801,7 @@ button { font-family: inherit; }
 .flagship-visual { width: 100%; }
 .flagship-frame { position: relative; }
 .flagship-frame::before {
-  content: ""; position: absolute; inset: 0;
+  content: ""; position: absolute; inset: 0; z-index: 0;
   background-image: var(--frame-bg, none);
   background-size: cover; background-position: center;
   filter: blur(18px) brightness(0.5) saturate(1.25);

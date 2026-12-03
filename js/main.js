@@ -543,7 +543,7 @@
   var previewImg = $('#flagshipPreviewImg');
   if (previewImg) {
     var initFrame = previewImg.closest('.flagship-frame');
-    if (initFrame) initFrame.style.setProperty('--frame-bg', 'url("' + previewImg.getAttribute('src') + '")');
+    if (initFrame) initFrame.style.setProperty('--frame-bg', 'url("' + previewImg.src + '")');
   }
   var caption = $('#flagshipCaption');
   $$('.tab-btn').forEach(function (tab) {
@@ -557,7 +557,7 @@
         var frame = previewImg.closest('.flagship-frame');
         if (frame) {
           frame.classList.toggle('is-portrait', tab.getAttribute('data-fit') === 'portrait');
-          frame.style.setProperty('--frame-bg', 'url("' + tab.getAttribute('data-img') + '")');
+          frame.style.setProperty('--frame-bg', 'url("' + new URL(tab.getAttribute('data-img'), document.baseURI).href + '")');
         }
         previewImg.src = tab.getAttribute('data-img');
         if (caption) caption.textContent = tab.getAttribute('data-caption');
