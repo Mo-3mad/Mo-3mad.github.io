@@ -550,6 +550,8 @@
         t.setAttribute('aria-selected', t === tab ? 'true' : 'false');
       });
       var swap = function () {
+        var frame = previewImg.closest('.flagship-frame');
+        if (frame) frame.classList.toggle('is-portrait', tab.getAttribute('data-fit') === 'portrait');
         previewImg.src = tab.getAttribute('data-img');
         if (caption) caption.textContent = tab.getAttribute('data-caption');
         previewImg.classList.remove('fading');
