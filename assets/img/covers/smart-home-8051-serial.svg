@@ -4,7 +4,7 @@
 <stop offset="0" stop-color="#0a1730"/><stop offset="1" stop-color="#050b18"/>
 </linearGradient>
 <radialGradient id="glow" cx="0.5" cy="0.42" r="0.55">
-<stop offset="0" stop-color="#ffb347" stop-opacity="0.20"/><stop offset="1" stop-color="#ffb347" stop-opacity="0"/>
+<stop offset="0" stop-color="#7dd3fc" stop-opacity="0.20"/><stop offset="1" stop-color="#7dd3fc" stop-opacity="0"/>
 </radialGradient>
 <pattern id="dots" width="34" height="34" patternUnits="userSpaceOnUse">
 <circle cx="2" cy="2" r="1.6" fill="#94b8ff" opacity="0.13"/>
@@ -13,8 +13,8 @@
 <rect width="800" height="500" fill="url(#bg)"/>
 <rect width="800" height="500" fill="url(#dots)"/>
 <rect width="800" height="500" fill="url(#glow)"/>
-<rect x="315" y="165" width="170" height="170" rx="18" fill="none" stroke="#ffb347" stroke-width="16"/><rect x="368" y="218" width="64" height="64" rx="10" fill="#38bdf8" opacity="0.9"/><path d="M345 165 V120 M400 165 V120 M455 165 V120 M345 380 V335 M400 380 V335 M455 380 V335 M315 200 H270 M315 250 H270 M315 300 H270 M530 200 H485 M530 250 H485 M530 300 H485" stroke="#ffb347" stroke-width="14" stroke-linecap="round"/>
+<rect x="315" y="165" width="170" height="170" rx="18" fill="none" stroke="#7dd3fc" stroke-width="16"/><rect x="368" y="218" width="64" height="64" rx="10" fill="#38bdf8" opacity="0.9"/><path d="M345 165 V120 M400 165 V120 M455 165 V120 M345 380 V335 M400 380 V335 M455 380 V335 M315 200 H270 M315 250 H270 M315 300 H270 M530 200 H485 M530 250 H485 M530 300 H485" stroke="#7dd3fc" stroke-width="14" stroke-linecap="round"/>
 <text x="48" y="428" font-family="'Segoe UI', Arial, sans-serif" font-size="30" font-weight="700" fill="#eef3ff">Smart Home 8051 · Serial C &amp; ASM</text>
 <text x="48" y="462" font-family="Consolas, monospace" font-size="17" letter-spacing="4" fill="#38bdf8">EMBEDDED</text>
-<rect x="0" y="492" width="800" height="8" fill="#ffb347"/>
+<rect x="0" y="492" width="800" height="8" fill="#7dd3fc"/>
 </svg>

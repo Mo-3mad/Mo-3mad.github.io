@@ -13,8 +13,8 @@
 <rect width="800" height="500" fill="url(#bg)"/>
 <rect width="800" height="500" fill="url(#dots)"/>
 <rect width="800" height="500" fill="url(#glow)"/>
-<path d="M330 190 L250 250 L330 310" fill="none" stroke="#38bdf8" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/><path d="M470 190 L550 250 L470 310" fill="none" stroke="#ffb347" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/><line x1="425" y1="175" x2="375" y2="325" stroke="#e8eefc" stroke-width="20" stroke-linecap="round" opacity="0.85"/>
+<path d="M330 190 L250 250 L330 310" fill="none" stroke="#38bdf8" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/><path d="M470 190 L550 250 L470 310" fill="none" stroke="#7dd3fc" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/><line x1="425" y1="175" x2="375" y2="325" stroke="#e8eefc" stroke-width="20" stroke-linecap="round" opacity="0.85"/>
 <text x="48" y="428" font-family="'Segoe UI', Arial, sans-serif" font-size="30" font-weight="700" fill="#eef3ff">CPU Scheduling Algorithms</text>
-<text x="48" y="462" font-family="Consolas, monospace" font-size="17" letter-spacing="4" fill="#ffb347">SOFTWARE</text>
+<text x="48" y="462" font-family="Consolas, monospace" font-size="17" letter-spacing="4" fill="#7dd3fc">SOFTWARE</text>
 <rect x="0" y="492" width="800" height="8" fill="#38bdf8"/>
 </svg>

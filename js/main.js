@@ -225,7 +225,7 @@
         dx = p.x - mouse.x; dy = p.y - mouse.y;
         dist = Math.sqrt(dx * dx + dy * dy);
         if (dist < MOUSE_LINK && dist > 0.01) {
-          ctx.strokeStyle = 'rgba(255, 150, 60, ' + (0.35 * (1 - dist / MOUSE_LINK)) + ')';
+          ctx.strokeStyle = 'rgba(56, 189, 248, ' + (0.35 * (1 - dist / MOUSE_LINK)) + ')';
           ctx.lineWidth = 1;
           ctx.beginPath(); ctx.moveTo(p.x, p.y); ctx.lineTo(mouse.x, mouse.y); ctx.stroke();
         }
@@ -242,7 +242,7 @@
           }
         }
 
-        ctx.fillStyle = p.orange ? 'rgba(255, 150, 60, 0.9)' : 'rgba(150, 190, 255, 0.75)';
+        ctx.fillStyle = p.orange ? 'rgba(56, 189, 248, 0.9)' : 'rgba(150, 190, 255, 0.75)';
         ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2); ctx.fill();
       }
       if (running) rafId = window.requestAnimationFrame(draw);
