@@ -364,6 +364,14 @@
   /* Mobile dropdown floats over the page instead of pushing it down */
   .nav-menu{position:absolute;top:100%;left:0;right:0;z-index:60;pointer-events:none}
   .nav-panel{pointer-events:auto}
+
+  /* Glass dropdown: translucent panel with blur, page shows through */
+  .nav-panel{
+    background:color-mix(in srgb, var(--surface) 74%, transparent);
+    -webkit-backdrop-filter:blur(16px) saturate(1.5);
+    backdrop-filter:blur(16px) saturate(1.5);
+    border-color:color-mix(in srgb, var(--line) 55%, transparent);
+  }
 </style>
 </head>
 <body>
