@@ -360,6 +360,10 @@
   @media (min-width:861px){
     .nav-menu{display:none}
   }
+
+  /* Mobile dropdown floats over the page instead of pushing it down */
+  .nav-menu{position:absolute;top:100%;left:0;right:0;z-index:60;pointer-events:none}
+  .nav-panel{pointer-events:auto}
 </style>
 </head>
 <body>
