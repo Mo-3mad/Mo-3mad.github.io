@@ -306,6 +306,11 @@
   .contact h2{color:var(--hero-ink);margin:0 0 6px;font-size:1.6rem}
   .contact p{color:var(--hero-ink-2);margin:0;max-width:30rem;font-size:.95rem}
   .contact-actions{display:flex;flex-wrap:wrap;gap:10px}
+  .contact-actions{flex-direction:column;align-items:stretch}
+  .contact .facts{flex:1 1 300px}
+  .contact .facts li{border-color:rgba(160,210,198,.25)}
+  .contact .facts li span{color:var(--hero-ink-2)}
+  .contact .facts a{color:var(--hero-ink)}
   .copy-note{font-family:"IBM Plex Mono",monospace;font-size:.78rem;color:var(--hero-ink-2);min-height:1.2em}
   footer{padding:26px 0 40px;color:var(--ink-3);font-size:.85rem}
   footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between}
@@ -728,14 +733,20 @@
       <div class="contact reveal">
         <div>
           <h2>Get in touch</h2>
-          <p>The fastest route is GitHub — all 17 project repos live under the Mo-3mad account. Based in Benha, Egypt.</p>
-          <p class="copy-note" id="copyNote" aria-live="polite"></p>
+          <p>The fastest route is an email or a call — or find me on GitHub and LinkedIn.</p>
+          <ul class="facts" style="margin-top:16px">
+            <li><span>Email</span><b><a href="mailto:moo.emad010@outlook.com">moo.emad010@outlook.com</a></b></li>
+            <li><span>Phone</span><b><a href="tel:+201014157751">+20 101 415 7751</a></b></li>
+            <li><span>LinkedIn</span><b><a href="https://www.linkedin.com/in/moo-emad" target="_blank" rel="noopener">linkedin.com/in/moo-emad ↗</a></b></li>
+            <li><span>GitHub</span><b><a href="https://github.com/Mo-3mad" target="_blank" rel="noopener">github.com/Mo-3mad ↗</a></b></li>
+            <li><span>Location</span><b>Benha, Egypt</b></li>
+            <li><span>Military service</span><b>Exempted</b></li>
+          </ul>
         </div>
         <div class="contact-actions">
-          <a class="btn btn-primary" href="https://github.com/Mo-3mad" target="_blank" rel="noopener">Open GitHub profile ↗</a>
-          <a class="btn btn-ghost" href="https://www.linkedin.com/in/moo-emad" target="_blank" rel="noopener">LinkedIn ↗</a>
-          <a class="btn btn-ghost" href="assets/Mohamed_Emad_CV.pdf" target="_blank" rel="noopener">Open CV</a>
-          <a class="btn btn-ghost" href="#projects">Browse projects</a>
+          <a class="btn btn-primary" href="mailto:moo.emad010@outlook.com">Send an email</a>
+          <a class="btn btn-ghost" href="tel:+201014157751">Call me</a>
+          <a class="btn btn-ghost" href="assets/Mohamed_Emad_CV.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>Open CV</a>
         </div>
       </div>
     </div>
@@ -792,26 +803,6 @@
     }
   }
 
-  // Copy GitHub link
-  var copyBtn = document.getElementById('copyGithub');
-  var note = document.getElementById('copyNote');
-  if (copyBtn) {
-    copyBtn.addEventListener('click', function(){
-      var url = 'https://github.com/Mo-3mad';
-      function done(){ if (note) note.textContent = 'Copied: ' + url; }
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(url).then(done, function(){ fallback(); });
-      } else { fallback(); }
-      function fallback(){
-        var ta = document.createElement('textarea');
-        ta.value = url; ta.style.position = 'fixed'; ta.style.opacity = '0';
-        document.body.appendChild(ta); ta.select();
-        try { document.execCommand('copy'); done(); }
-        catch(e){ if (note) note.textContent = url; }
-        document.body.removeChild(ta);
-      }
-    });
-  }
 })();
 </script>
 
