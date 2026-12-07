@@ -335,6 +335,31 @@
   .c-label{font-size:.7rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--hero-ink-2)}
   .c-value{font-weight:600;font-size:.98rem;overflow-wrap:anywhere}
   .contact .contact-actions{flex-direction:row}
+
+  /* Nav: inline links on desktop, hamburger + floating panel on phones */
+  .nav-links{display:flex;align-items:center;gap:8px}
+  .nav-toggle{display:none}
+  .nav-menu{border-top:none}
+  .nav-panel{
+    background:var(--surface);border:1px solid var(--line);border-radius:16px;
+    box-shadow:0 24px 48px rgba(2,20,28,.22);padding:8px;margin:10px 0 16px;
+    animation:navPanelIn .18s ease;
+  }
+  @keyframes navPanelIn{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+  .nav-panel a.nav-link{
+    display:flex;width:100%;box-sizing:border-box;justify-content:space-between;align-items:center;
+    padding:12px 14px;border-radius:10px;font-size:.95rem;color:var(--ink);font-weight:500;
+  }
+  .nav-panel a.nav-link::after{content:"\203A";font-size:1.15rem;line-height:1;color:var(--ink-3)}
+  .nav-panel a.nav-link + a.nav-link{border-top:1px solid var(--line)}
+  .nav-panel a.nav-cta{display:flex;justify-content:center;margin-top:8px;padding:12px 14px;border-radius:10px}
+  @media (max-width:860px){
+    .nav-links{display:none}
+    .nav-toggle{display:inline-flex}
+  }
+  @media (min-width:861px){
+    .nav-menu{display:none}
+  }
 </style>
 </head>
 <body>
@@ -342,17 +367,27 @@
 <nav class="nav" aria-label="Portfolio sections">
   <div class="wrap nav-in">
     <a class="nav-name" href="#top">Mohamed Emad Fawzy</a>
-    <button type="button" class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false" aria-controls="navMenu"><span></span><span></span><span></span></button>
-  </div>
-  <div class="nav-menu" id="navMenu" hidden>
-    <div class="wrap nav-menu-in">
+    <div class="nav-links">
       <a class="nav-link" href="#about">About</a>
       <a class="nav-link" href="#experience">Experience</a>
       <a class="nav-link" href="#projects">Projects</a>
       <a class="nav-link" href="#skills">Skills</a>
       <a class="nav-link" href="#education">Education</a>
-      <a class="nav-link" href="#contact">Contact</a>
       <a class="nav-cta" href="https://github.com/Mo-3mad" target="_blank" rel="noopener">GitHub ↗</a>
+    </div>
+    <button type="button" class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false" aria-controls="navMenu"><span></span><span></span><span></span></button>
+  </div>
+  <div class="nav-menu" id="navMenu" hidden>
+    <div class="wrap">
+      <div class="nav-panel">
+        <a class="nav-link" href="#about">About</a>
+        <a class="nav-link" href="#experience">Experience</a>
+        <a class="nav-link" href="#projects">Projects</a>
+        <a class="nav-link" href="#skills">Skills</a>
+        <a class="nav-link" href="#education">Education</a>
+        <a class="nav-link" href="#contact">Contact</a>
+        <a class="nav-cta" href="https://github.com/Mo-3mad" target="_blank" rel="noopener">GitHub ↗</a>
+      </div>
     </div>
   </div>
 </nav>
