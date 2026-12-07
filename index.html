@@ -95,7 +95,11 @@
     backdrop-filter:blur(10px);
     border-bottom:1px solid var(--line);
   }
-  .nav-in{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
+  .nav-in{display:flex;align-items:center;gap:8px;flex-wrap:nowrap;padding-top:8px;padding-bottom:8px}
+  .nav-toggle{display:inline-flex;flex-direction:column;justify-content:center;gap:5px;width:42px;height:42px;padding:11px;background:transparent;border:1px solid var(--line);border-radius:10px;cursor:pointer;flex:none}
+  .nav-toggle span{display:block;height:2px;background:var(--ink);border-radius:2px}
+  .nav-menu{border-top:1px solid var(--line)}
+  .nav-menu-in{display:flex;flex-wrap:wrap;gap:4px;padding-top:10px;padding-bottom:14px;align-items:center}
   .nav-name{font-family:"Archivo",sans-serif;font-weight:800;font-size:.95rem;letter-spacing:-.01em;color:var(--ink);text-decoration:none;margin-right:auto;padding:6px 0}
   .nav-name span{color:var(--teal)}
   .nav a.nav-link{
@@ -338,12 +342,18 @@
 <nav class="nav" aria-label="Portfolio sections">
   <div class="wrap nav-in">
     <a class="nav-name" href="#top">Mohamed Emad Fawzy</a>
-    <a class="nav-link" href="#about">About</a>
-    <a class="nav-link" href="#experience">Experience</a>
-    <a class="nav-link" href="#projects">Projects</a>
-    <a class="nav-link" href="#skills">Skills</a>
-    <a class="nav-link" href="#education">Education</a>
-    <a class="nav-cta" href="https://github.com/Mo-3mad" target="_blank" rel="noopener">GitHub ↗</a>
+    <button type="button" class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false" aria-controls="navMenu"><span></span><span></span><span></span></button>
+  </div>
+  <div class="nav-menu" id="navMenu" hidden>
+    <div class="wrap nav-menu-in">
+      <a class="nav-link" href="#about">About</a>
+      <a class="nav-link" href="#experience">Experience</a>
+      <a class="nav-link" href="#projects">Projects</a>
+      <a class="nav-link" href="#skills">Skills</a>
+      <a class="nav-link" href="#education">Education</a>
+      <a class="nav-link" href="#contact">Contact</a>
+      <a class="nav-cta" href="https://github.com/Mo-3mad" target="_blank" rel="noopener">GitHub ↗</a>
+    </div>
   </div>
 </nav>
 
@@ -789,6 +799,20 @@
       });
     });
   });
+
+  // Nav menu toggle
+  var navToggle = document.getElementById('navToggle');
+  var navMenu = document.getElementById('navMenu');
+  if (navToggle && navMenu) {
+    navToggle.addEventListener('click', function () {
+      var willOpen = navMenu.hasAttribute('hidden');
+      if (willOpen) { navMenu.removeAttribute('hidden'); navToggle.setAttribute('aria-expanded', 'true'); }
+      else { navMenu.setAttribute('hidden', ''); navToggle.setAttribute('aria-expanded', 'false'); }
+    });
+    navMenu.addEventListener('click', function (e) {
+      if (e.target.closest('a')) { navMenu.setAttribute('hidden', ''); navToggle.setAttribute('aria-expanded', 'false'); }
+    });
+  }
 
   // Reveal on scroll (respects reduced motion via CSS + check)
   var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
